@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>mushroom store</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="./logo-light.png" type="image/x-icon">
+        <link href="./style.css" rel="stylesheet" type="text/css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header class="page-header">
+
+            <button class="theme-toggle">темная тема</button>
+            <nav class="main-nav">
+                <a href="#" class="logo">
+                    <img id="logo-icon" src="img/logo-light.png" width="60" height="60" alt="лого-грибочек">
+                </a>
+                <ul class="site-navigation">
+                    <li><a href="#">о нас</a></li>
+                    <li><a href="#">о грибах</a></li>
+                    <li><a href="#">акции</a></li>
+                    <li><a href="#">faq</a></li>
+                    <li><a href="#">контакты</a></li>
+                </ul>
+                <a class="basket" href="#">
+                    <img id="basket-icon" src="img/basket-light.png" width="45" height="45" alt="ваша корзина">
+                </a>
+            </nav>
+        </header>
+
+        <main class="main-content">
+
+            <section class="about-us">
+                <h1>гриб на любой вкус!</h1>
+                <p>скоро в ассортименте появятся ягоды!</p>
+                <p>подпишитесь на рассылку, чтобы не пропустить новинки!</p>
+                <div class="subscribe">
+                    <img src="img/main-photo.jpg" alt="грибы">
+                    <button class="subscribe-btn">подписаться</button>
+                </div>
+            </section>
+
+            <section class="filters">
+                <h2>фильтр</h2>
+                <form id="filter-form">
+                    <fieldset>
+                        <legend>съедобность</legend>
+                        <label><input type="checkbox" name="edibility" value="съедобный"> съедобный</label>
+                        <label><input type="checkbox" name="edibility" value="ядовитый"> ядовитый</label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>внешний вид</legend>
+                        <label><input type="checkbox" name="appearance" value="красивый"> красивый</label>
+                        <label><input type="checkbox" name="appearance" value="некрасивый"> некрасивый</label>
+                    </fieldset>
+                </form>
+            </section>
+
+            <section class="catalogue">
+                    <h2>лесной ассортимент</h2>
+                <ul class="cards">
+                    <li class="card">
+                        <img class="card-img" src="img/shroom1.png" width="150" height="150" alt="мухомор">
+                        <div class="card-content">
+                            <h3 class="card-title">amanita muscaria</h3>
+                            <p class="card-description">красный мухомор. можно отравиться, однако летальный исход маловероятен...</p>
+                            <ul class="card-features">
+                                <li>красивый</li>
+                                <li>ядовитый</li>
+                            </ul>
+                        </div>
+                        <p class="card-price">
+                            <span class="card-price-name">цена:</span>
+                            <span class="card-price-value">200 ₽ / штука</span>
+                        </p>
+                    </li>
+                    <li class="card">
+                        <img class="card-img" src="img/shroom2.png" width="150" height="150" alt="белый гриб">
+                        <div class="card-content">
+                            <h3 class="card-title">bolétus edúlis</h3>
+                            <p class="card-description">белый гриб - король леса и грибов. изосканно вкусный. если ты его нашел - ты настоящий грибник!</p>
+                            <ul class="card-features">
+                                <li>красивый</li>
+                                <li>съедобный</li>
+                            </ul>
+                        </div>
+                        <p class="card-price">
+                            <span class="card-price-name">цена:</span>
+                            <span class="card-price-value">700 ₽ / штука</span>
+                        </p>
+                    </li>
+                    <li class="card">
+                        <img class="card-img" src="img/shroom3.png" width="150" height="150" alt="груздь">
+                        <div class="card-content">
+                            <h3 class="card-title">lactárius nécator</h3>
+                            <p class="card-description">груздь черный. неприметный, хорошо прячется под листьями и землей, поэтому очень тяжело искать.</p>
+                            <ul class="card-features">
+                                <li>некрасивый</li>
+                                <li>съедобный</li>
+                            </ul>
+                        </div>
+                        <p class="card-price">
+                            <span class="card-price-name">цена:</span>
+                            <span class="card-price-value">600 ₽ / штука</span>
+                        </p>
+                    </li>
+                    <li class="card">
+                        <img class="card-img" src="img/shroom4.png" width="150" height="150" alt="лисичка">
+                        <div class="card-content">
+                            <h3 class="card-title">cantharēllus cibārius</h3>
+                            <p class="card-description">лисичка обычновенная. растет полянами повсеместно.</p>
+                            <ul class="card-features">
+                                <li>красивый</li>
+                                <li>съедобный</li>
+                            </ul>
+                        </div>
+                        <p class="card-price">
+                            <span class="card-price-name">цена:</span>
+                            <span class="card-price-value">100 ₽ / штука</span>
+                        </p>
+                    </li>
+                    <li class="card">
+                        <img class="card-img" src="img/shroom5.png" width="150" height="150" alt="поганка">
+                        <div class="card-content">
+                            <h3 class="card-title">amanita phalloides</h3>
+                            <p class="card-description">бледная поганка. 30 граммов гриба вызывает тяжелое отравление. весоковероятная смерть...</p>
+                            <ul class="card-features">
+                                <li>некрасивый</li>
+                                <li>ядовитый</li>
+                            </ul>
+                        </div>
+                        <p class="card-price">
+                            <span class="card-price-name">цена:</span>
+                            <span class="card-price-value">100 000 ₽ / штука</span>
+                        </p>
+                    </li>
+
+                    <li class="card">
+                        <img class="card-img" src="img/shroom6.png" width="150" height="150" alt="подосиновик">
+                        <div class="card-content">
+                            <h3 class="card-title">léccinum aurantíacum</h3>
+                            <p class="card-description">подосиновик. самый красивый и самый лучший гриб на планете.</p>
+                            <ul class="card-features">
+                                <li>красивый</li>
+                                <li>сьедобный</li>
+                            </ul>
+                        </div>
+                        <p class="card-price">
+                            <span class="card-price-name">цена:</span>
+                            <span class="card-price-value">1 000 ₽ / штука</span>
+                        </p>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+        <footer class="main-footer">
+            <div class="footer-container">
+                <p class="logo">
+                    <img id="logo-icon-footer" src="img/logo-light.png" width="70" height="70" alt="лого-гриб">
+                </p>
+                <p class="policy"><a href="#">рисунки коростиной марии</a></p>
+                <p class="copyright">грибы ©2025 все права защищены</p>
+            </div>
+        </footer>
+    <script src="./script.js"></script>
+    </body>
+</html>
